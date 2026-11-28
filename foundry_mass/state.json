@@ -130,9 +130,11 @@
     "ll_furniture_kitchen_chair",
     "ll_furniture_kitchen_counter",
     "ll_furniture_kitchen_cupboard",
-    "ll_furniture_kitchen_table"
+    "ll_furniture_kitchen_table",
+    "ll_furniture_locker",
+    "ll_furniture_low_stool"
   ],
-  "last_run_id": "46153627988",
+  "last_run_id": "46193357131",
   "golden_approved": false,
-  "remaining": 232
+  "remaining": 230
 }

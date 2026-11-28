@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_low_stool",
+  "source_glb_sha256": "8dd300d894110cd418fe3882d480230cb5723e7068fb5611e9b4321e15657097",
+  "atlas_sha256": "5984342e089233cece2d9f04acabec3b8efab54eeb2b5f3582f2b92627f128b4",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2662898,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_locker",
+  "source_glb_sha256": "7d9adfbefbf024a95120e024d05c9c425e695510bddd147649cf2e0490e9c042",
+  "atlas_sha256": "fb2d56b5c6df69d4ecce273120537621754960a42ad7edc659ae9137d51c44d9",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2672438,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
