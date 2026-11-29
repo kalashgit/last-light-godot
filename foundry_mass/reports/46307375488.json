@@ -1,0 +1,42 @@
+{
+  "run_id": "46307375488",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 136,
+  "remaining": 224,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_office_chair",
+      "source_glb_sha256": "92e14e1b62c69dd536480e8d2508aa77fc504b3d536005f9313acbae7f80a70c",
+      "atlas_sha256": "acce5ab482d125f92d56a7794e1e5a0afa999684809adffa4795f8696c9097f6",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2721818,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_park_bench",
+      "source_glb_sha256": "9eaa16a296ff079bbe1dc461be1f7c70d26e0b59cb8c216bac8a46d21446906d",
+      "atlas_sha256": "d9c3f164a37f1df92f334b264df3b182637a7e4112cfc03fbf18ab20790b4fd4",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2662898,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

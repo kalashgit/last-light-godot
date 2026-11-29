@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_park_bench",
+  "source_glb_sha256": "9eaa16a296ff079bbe1dc461be1f7c70d26e0b59cb8c216bac8a46d21446906d",
+  "atlas_sha256": "d9c3f164a37f1df92f334b264df3b182637a7e4112cfc03fbf18ab20790b4fd4",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2662898,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -136,9 +136,11 @@
     "ll_furniture_mattress",
     "ll_furniture_medicine_cabinet",
     "ll_furniture_microwave",
-    "ll_furniture_nightstand"
+    "ll_furniture_nightstand",
+    "ll_furniture_office_chair",
+    "ll_furniture_park_bench"
   ],
-  "last_run_id": "46259962247",
+  "last_run_id": "46307375488",
   "golden_approved": false,
-  "remaining": 226
+  "remaining": 224
 }

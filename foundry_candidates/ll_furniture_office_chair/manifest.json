@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_office_chair",
+  "source_glb_sha256": "92e14e1b62c69dd536480e8d2508aa77fc504b3d536005f9313acbae7f80a70c",
+  "atlas_sha256": "acce5ab482d125f92d56a7794e1e5a0afa999684809adffa4795f8696c9097f6",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2721818,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
