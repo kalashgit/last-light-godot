@@ -1,0 +1,42 @@
+{
+  "run_id": "46218620702",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 132,
+  "remaining": 228,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_mattress",
+      "source_glb_sha256": "da36997e0a868f2d7d6047d0186137ad31e78f712c20bfeeed4f74d16b227da5",
+      "atlas_sha256": "1732d77a502c4088295cb0b88770dc8757b2beab6c2623672347269f527c63af",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2721390,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_medicine_cabinet",
+      "source_glb_sha256": "6804bf73956711f68f9b628ae57bfb81dec627407faed1092e8c7c53082f1e3e",
+      "atlas_sha256": "c8448dbcb8dbdfbb8410f9de9eedce5c1be19c6d35ee67690113c6e0e6c4578f",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2667668,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
