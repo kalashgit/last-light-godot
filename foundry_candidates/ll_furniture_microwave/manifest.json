@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_microwave",
+  "source_glb_sha256": "656b8e4d491012e31d2d6dcc5db7626cfb0c4f863ab22eb884def4c664cefd61",
+  "atlas_sha256": "29c9d96bf0b4d63bb5a21aa9306d3a1360b90cf962f49b4dda8923053fc01079",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2749733,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

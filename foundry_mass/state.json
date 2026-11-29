@@ -134,9 +134,11 @@
     "ll_furniture_locker",
     "ll_furniture_low_stool",
     "ll_furniture_mattress",
-    "ll_furniture_medicine_cabinet"
+    "ll_furniture_medicine_cabinet",
+    "ll_furniture_microwave",
+    "ll_furniture_nightstand"
   ],
-  "last_run_id": "46218620702",
+  "last_run_id": "46259962247",
   "golden_approved": false,
-  "remaining": 228
+  "remaining": 226
 }

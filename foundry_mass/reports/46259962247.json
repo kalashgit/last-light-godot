@@ -1,0 +1,42 @@
+{
+  "run_id": "46259962247",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 134,
+  "remaining": 226,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_microwave",
+      "source_glb_sha256": "656b8e4d491012e31d2d6dcc5db7626cfb0c4f863ab22eb884def4c664cefd61",
+      "atlas_sha256": "29c9d96bf0b4d63bb5a21aa9306d3a1360b90cf962f49b4dda8923053fc01079",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2749733,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_nightstand",
+      "source_glb_sha256": "5aeb23de3a004f0a99f9736a5c60212b3feb970cc906e2e2c38478b4199b144c",
+      "atlas_sha256": "ed3432c2880f545fb4db6982646dbea1a0d753a6f436a9cc3200274d2c62990c",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2672438,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
