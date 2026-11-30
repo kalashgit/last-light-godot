@@ -1,0 +1,42 @@
+{
+  "run_id": "46339572338",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 138,
+  "remaining": 222,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_refrigerator",
+      "source_glb_sha256": "4edac9ae45b4224973d32fb355240f7b0302ba9673e04ddfe4d45713c1fc7877",
+      "atlas_sha256": "f1ac65f974eed31f4c9d128cb8205531300d7928c9a22cb36b57ba6869118eae",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2747348,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_shower_tray",
+      "source_glb_sha256": "c7dd948fa63af09ed8d1f364f479a55ffd8caf2c516a56aa77312f2020ff831e",
+      "atlas_sha256": "5cae5e6ff1b25ac051c79ce65569648c1854fdee61e6607e4714cf844ccbc331",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2670053,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

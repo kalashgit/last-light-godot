@@ -138,9 +138,11 @@
     "ll_furniture_microwave",
     "ll_furniture_nightstand",
     "ll_furniture_office_chair",
-    "ll_furniture_park_bench"
+    "ll_furniture_park_bench",
+    "ll_furniture_refrigerator",
+    "ll_furniture_shower_tray"
   ],
-  "last_run_id": "46307375488",
+  "last_run_id": "46339572338",
   "golden_approved": false,
-  "remaining": 224
+  "remaining": 222
 }

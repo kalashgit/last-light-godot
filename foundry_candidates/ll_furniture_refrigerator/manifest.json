@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_refrigerator",
+  "source_glb_sha256": "4edac9ae45b4224973d32fb355240f7b0302ba9673e04ddfe4d45713c1fc7877",
+  "atlas_sha256": "f1ac65f974eed31f4c9d128cb8205531300d7928c9a22cb36b57ba6869118eae",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2747348,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

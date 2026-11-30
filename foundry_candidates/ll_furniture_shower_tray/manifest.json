@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_shower_tray",
+  "source_glb_sha256": "c7dd948fa63af09ed8d1f364f479a55ffd8caf2c516a56aa77312f2020ff831e",
+  "atlas_sha256": "5cae5e6ff1b25ac051c79ce65569648c1854fdee61e6607e4714cf844ccbc331",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2670053,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
