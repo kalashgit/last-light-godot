@@ -140,9 +140,11 @@
     "ll_furniture_office_chair",
     "ll_furniture_park_bench",
     "ll_furniture_refrigerator",
-    "ll_furniture_shower_tray"
+    "ll_furniture_shower_tray",
+    "ll_furniture_side_table",
+    "ll_furniture_single_bed"
   ],
-  "last_run_id": "46339572338",
+  "last_run_id": "46412402798",
   "golden_approved": false,
-  "remaining": 222
+  "remaining": 220
 }

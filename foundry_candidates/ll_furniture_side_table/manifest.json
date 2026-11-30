@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_side_table",
+  "source_glb_sha256": "62a4699e5ebe60ecc8a9dc4d578cfad25c1c3f01b0de96a160e1ef8142aaaddd",
+  "atlas_sha256": "9c1e2806f1c428fe338511200d46bbe4db20e5676efad8435af96b1cb4d0527f",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2662898,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
