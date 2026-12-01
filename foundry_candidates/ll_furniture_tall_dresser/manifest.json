@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_tall_dresser",
+  "source_glb_sha256": "1dddcc4f6caa37f9c107c44d7610f972b249874dc471762215461e2c95ebc911",
+  "atlas_sha256": "c8448dbcb8dbdfbb8410f9de9eedce5c1be19c6d35ee67690113c6e0e6c4578f",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2667668,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

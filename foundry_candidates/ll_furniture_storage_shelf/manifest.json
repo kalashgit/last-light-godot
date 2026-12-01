@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_storage_shelf",
+  "source_glb_sha256": "602079ea0d0194815266130b83d39c8951e514f5f57499e22d0a56c454b92be8",
+  "atlas_sha256": "a5253d1f79e7b2e8bb84a0e132e7b39a9b819ee790522ba54e785e03ff54a236",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2717048,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

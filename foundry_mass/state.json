@@ -144,9 +144,11 @@
     "ll_furniture_side_table",
     "ll_furniture_single_bed",
     "ll_furniture_sink_cabinet",
-    "ll_furniture_storage_chest"
+    "ll_furniture_storage_chest",
+    "ll_furniture_storage_shelf",
+    "ll_furniture_tall_dresser"
   ],
-  "last_run_id": "46544963986",
+  "last_run_id": "46694160016",
   "golden_approved": false,
-  "remaining": 218
+  "remaining": 216
 }
