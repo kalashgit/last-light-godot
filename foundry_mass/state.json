@@ -142,9 +142,11 @@
     "ll_furniture_refrigerator",
     "ll_furniture_shower_tray",
     "ll_furniture_side_table",
-    "ll_furniture_single_bed"
+    "ll_furniture_single_bed",
+    "ll_furniture_sink_cabinet",
+    "ll_furniture_storage_chest"
   ],
-  "last_run_id": "46412402798",
+  "last_run_id": "46544963986",
   "golden_approved": false,
-  "remaining": 220
+  "remaining": 218
 }

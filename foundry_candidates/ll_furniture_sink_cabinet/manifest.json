@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_sink_cabinet",
+  "source_glb_sha256": "50e946b40554f60de0f57dd8147e10c1e93914c4a5e8b26012dbe1f3f56f831a",
+  "atlas_sha256": "a5557d518848549552205a03bdaccb5e8f9e9b98f67ccf6b2a28bf1291ef9d29",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2733833,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

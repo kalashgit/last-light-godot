@@ -1,0 +1,42 @@
+{
+  "run_id": "46544963986",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 142,
+  "remaining": 218,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_sink_cabinet",
+      "source_glb_sha256": "50e946b40554f60de0f57dd8147e10c1e93914c4a5e8b26012dbe1f3f56f831a",
+      "atlas_sha256": "a5557d518848549552205a03bdaccb5e8f9e9b98f67ccf6b2a28bf1291ef9d29",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2733833,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_storage_chest",
+      "source_glb_sha256": "2de3502a6ce48035f945f910402170471a1ffa34c32bab57b818d30f06d53eed",
+      "atlas_sha256": "d4fc1272bdf28dbba57ba0b9c7ad28c8536df8254074640e7a591a85e5f7f2b2",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2719433,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

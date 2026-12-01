@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_storage_chest",
+  "source_glb_sha256": "2de3502a6ce48035f945f910402170471a1ffa34c32bab57b818d30f06d53eed",
+  "atlas_sha256": "d4fc1272bdf28dbba57ba0b9c7ad28c8536df8254074640e7a591a85e5f7f2b2",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2719433,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
