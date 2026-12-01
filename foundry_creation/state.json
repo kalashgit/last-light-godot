@@ -138,9 +138,11 @@
     "ll_generated_portable_generator_016",
     "ll_generated_vending_machine_016",
     "ll_generated_street_dumpster_016",
-    "ll_generated_raised_planter_016"
+    "ll_generated_raised_planter_016",
+    "ll_generated_industrial_locker_017",
+    "ll_generated_tool_chest_017"
   ],
-  "remaining": 376,
-  "last_approved_source_bundle_tag": "foundry-created-46514874858",
+  "remaining": 374,
+  "last_approved_source_bundle_tag": "foundry-created-46629506869",
   "golden_approved": false
 }
