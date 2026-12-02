@@ -1,0 +1,42 @@
+{
+  "run_id": "46899516866",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 146,
+  "remaining": 214,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_three_seat_sofa",
+      "source_glb_sha256": "01775fec5f839684d1d34c1677ae6086a16514159974a03acec5838e0a8d2bc9",
+      "atlas_sha256": "0569be04db5a6052fe64bfa0e96a93b8334c5fd7bfbd6052a169a2ffa478614b",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2738085,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_toilet",
+      "source_glb_sha256": "1dade0a04bacdfbe620156230b6129d2564b2cbed1a9e7c74e3c6d319696f1e9",
+      "atlas_sha256": "7ee846c9ac1f530b527bfb3926953cb8219e8dc723b6f9be06973f69eb134818",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2733430,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

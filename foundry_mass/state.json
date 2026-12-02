@@ -146,9 +146,11 @@
     "ll_furniture_sink_cabinet",
     "ll_furniture_storage_chest",
     "ll_furniture_storage_shelf",
-    "ll_furniture_tall_dresser"
+    "ll_furniture_tall_dresser",
+    "ll_furniture_three_seat_sofa",
+    "ll_furniture_toilet"
   ],
-  "last_run_id": "46694160016",
+  "last_run_id": "46899516866",
   "golden_approved": false,
-  "remaining": 216
+  "remaining": 214
 }

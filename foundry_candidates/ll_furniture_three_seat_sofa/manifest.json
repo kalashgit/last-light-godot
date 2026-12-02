@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_three_seat_sofa",
+  "source_glb_sha256": "01775fec5f839684d1d34c1677ae6086a16514159974a03acec5838e0a8d2bc9",
+  "atlas_sha256": "0569be04db5a6052fe64bfa0e96a93b8334c5fd7bfbd6052a169a2ffa478614b",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2738085,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

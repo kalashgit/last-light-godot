@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_toilet",
+  "source_glb_sha256": "1dade0a04bacdfbe620156230b6129d2564b2cbed1a9e7c74e3c6d319696f1e9",
+  "atlas_sha256": "7ee846c9ac1f530b527bfb3926953cb8219e8dc723b6f9be06973f69eb134818",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2733430,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
