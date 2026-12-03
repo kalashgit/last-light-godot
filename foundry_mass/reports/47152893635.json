@@ -1,0 +1,42 @@
+{
+  "run_id": "47152893635",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 148,
+  "remaining": 212,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_toy_chest",
+      "source_glb_sha256": "fd3e4c15d40d2dc9334576d0616c1434f640023ee865e0936d0ed9f49cebe8ef",
+      "atlas_sha256": "efd6045eecf4a19cccf67063428218bab8581067f15af7304368b922c6afac5e",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2667668,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_tv_stand",
+      "source_glb_sha256": "8ac14492fc0f6f85030504fa098820144c61222d099d25f1f798d7c261040ed0",
+      "atlas_sha256": "cfa63c024ba54f44a58a35e46cbca33becfeb0b52e22ea3cc1d5e63c266a09b5",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2714663,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

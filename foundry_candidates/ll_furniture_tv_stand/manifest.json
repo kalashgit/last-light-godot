@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_tv_stand",
+  "source_glb_sha256": "8ac14492fc0f6f85030504fa098820144c61222d099d25f1f798d7c261040ed0",
+  "atlas_sha256": "cfa63c024ba54f44a58a35e46cbca33becfeb0b52e22ea3cc1d5e63c266a09b5",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2714663,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
