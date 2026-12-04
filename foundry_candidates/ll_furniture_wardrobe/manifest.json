@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_wardrobe",
+  "source_glb_sha256": "ad946be7ed7596bf266df45d4e16aeb161ae6f160867df67e2a31599a8b97d00",
+  "atlas_sha256": "c0048dc8b0f75984f7a65d1afef61562352d186d45607b95ea150c48e40cb697",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2672438,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -152,9 +152,11 @@
     "ll_furniture_toy_chest",
     "ll_furniture_tv_stand",
     "ll_furniture_two_seat_sofa",
-    "ll_furniture_wall_shelf"
+    "ll_furniture_wall_shelf",
+    "ll_furniture_wardrobe",
+    "ll_furniture_washing_machine"
   ],
-  "last_run_id": "47302722786",
+  "last_run_id": "47393373142",
   "golden_approved": false,
-  "remaining": 210
+  "remaining": 208
 }

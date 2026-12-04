@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_washing_machine",
+  "source_glb_sha256": "3dbe3169f1047a1a75ae87b0b88713e09f05c99d7ef2d1e94e9fb2addcddbade",
+  "atlas_sha256": "3d23c610320b5ea7ad1a3ef5a105a833e28a073956d88abe0ddaec6716ec170b",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2798677,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
