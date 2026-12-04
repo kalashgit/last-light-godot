@@ -150,9 +150,11 @@
     "ll_furniture_three_seat_sofa",
     "ll_furniture_toilet",
     "ll_furniture_toy_chest",
-    "ll_furniture_tv_stand"
+    "ll_furniture_tv_stand",
+    "ll_furniture_two_seat_sofa",
+    "ll_furniture_wall_shelf"
   ],
-  "last_run_id": "47152893635",
+  "last_run_id": "47302722786",
   "golden_approved": false,
-  "remaining": 212
+  "remaining": 210
 }

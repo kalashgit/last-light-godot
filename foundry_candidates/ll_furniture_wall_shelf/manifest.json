@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_wall_shelf",
+  "source_glb_sha256": "ba5d74f4cc4cff48a905c78868ae8bd3b808cfa49523f7e417facf5ad4876ec4",
+  "atlas_sha256": "0033ee2799d8a343b300e94fc2e2f3e5b767bbe4a28ebca4db8c9b216e54eaf2",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2670053,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
