@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_writing_desk",
+  "source_glb_sha256": "bfe180cf8871dce6978c439dbbd2813e0b39963d23a90f7622955a306488ce77",
+  "atlas_sha256": "54d950aaf80a431e76ef8742b39f7ee508b9ddd1d0468a0ec6a29975168b05ba",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2756888,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

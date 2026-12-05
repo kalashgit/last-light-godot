@@ -156,9 +156,11 @@
     "ll_furniture_wardrobe",
     "ll_furniture_washing_machine",
     "ll_furniture_work_desk",
-    "ll_furniture_workbench"
+    "ll_furniture_workbench",
+    "ll_furniture_writing_desk",
+    "ll_household_alarm_clock"
   ],
-  "last_run_id": "47458328894",
+  "last_run_id": "47502649605",
   "golden_approved": false,
-  "remaining": 206
+  "remaining": 204
 }

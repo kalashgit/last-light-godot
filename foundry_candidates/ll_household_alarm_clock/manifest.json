@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_alarm_clock",
+  "source_glb_sha256": "d8b7edea5f2aefbaeee78f2bf19efde2a3ea16a520ac98dc114481e791c62402",
+  "atlas_sha256": "7a4520aa816fb28d3b18499583e744b79a314ffb33db2dbfec58db573c950ac7",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2707598,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

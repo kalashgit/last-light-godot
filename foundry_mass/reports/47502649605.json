@@ -1,0 +1,42 @@
+{
+  "run_id": "47502649605",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 156,
+  "remaining": 204,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_writing_desk",
+      "source_glb_sha256": "bfe180cf8871dce6978c439dbbd2813e0b39963d23a90f7622955a306488ce77",
+      "atlas_sha256": "54d950aaf80a431e76ef8742b39f7ee508b9ddd1d0468a0ec6a29975168b05ba",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2756888,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_alarm_clock",
+      "source_glb_sha256": "d8b7edea5f2aefbaeee78f2bf19efde2a3ea16a520ac98dc114481e791c62402",
+      "atlas_sha256": "7a4520aa816fb28d3b18499583e744b79a314ffb33db2dbfec58db573c950ac7",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2707598,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
