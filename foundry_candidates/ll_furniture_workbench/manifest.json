@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_workbench",
+  "source_glb_sha256": "9607f60f8753fdf4d6a302cec516aae344532e70c4be8da5a35fe3cd6cace2b2",
+  "atlas_sha256": "d372d29bd63375b879eee3ae4ff5f4f86c4622d3a15276a910fdf635f52c24ad",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2665283,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_furniture_work_desk",
+  "source_glb_sha256": "7d70c3186195781d3587e9c91dce016a2fa525860de773105bd1b2703b57c647",
+  "atlas_sha256": "4a71344f18b42f5bad2364226d5be3a167a17275414eecdae628eaebb145af42",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2670053,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

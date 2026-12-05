@@ -1,0 +1,42 @@
+{
+  "run_id": "47458328894",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 154,
+  "remaining": 206,
+  "generated": [
+    {
+      "asset_id": "ll_furniture_work_desk",
+      "source_glb_sha256": "7d70c3186195781d3587e9c91dce016a2fa525860de773105bd1b2703b57c647",
+      "atlas_sha256": "4a71344f18b42f5bad2364226d5be3a167a17275414eecdae628eaebb145af42",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2670053,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_furniture_workbench",
+      "source_glb_sha256": "9607f60f8753fdf4d6a302cec516aae344532e70c4be8da5a35fe3cd6cace2b2",
+      "atlas_sha256": "d372d29bd63375b879eee3ae4ff5f4f86c4622d3a15276a910fdf635f52c24ad",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2665283,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
