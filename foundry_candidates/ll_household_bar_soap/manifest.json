@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_bar_soap",
+  "source_glb_sha256": "44b6033fab49f75dfea4dc2ede1eb6a98a2a7cd9530df0d7bcc9d9cb0047a044",
+  "atlas_sha256": "2f644e5da38e5516f1efe5271eca425abd647a037c1453cc09b0cd582cb96b51",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2627445,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

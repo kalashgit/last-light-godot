@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_backpack",
+  "source_glb_sha256": "80471afb9b062b11ac9fb6760e0ca582ff9a4b64f132ecffd8f66c3c31815f5b",
+  "atlas_sha256": "e3cda795c7f57b66edd5115a57cf0954146bc08f699015f405a17adbb1be6ec5",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2721390,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -158,9 +158,11 @@
     "ll_furniture_work_desk",
     "ll_furniture_workbench",
     "ll_furniture_writing_desk",
-    "ll_household_alarm_clock"
+    "ll_household_alarm_clock",
+    "ll_household_backpack",
+    "ll_household_bar_soap"
   ],
-  "last_run_id": "47502649605",
+  "last_run_id": "47551406087",
   "golden_approved": false,
-  "remaining": 204
+  "remaining": 202
 }
