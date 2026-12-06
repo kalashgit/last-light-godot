@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_bucket",
+  "source_glb_sha256": "732d2e0be084b04a62ea019d350170f5e433b3c6a1585abd4704dc089e46c9ef",
+  "atlas_sha256": "90b8a3b8f8d276735eea764cd91a2d3e4a7a9c6a6958ceb5d1c2a0d3a5480231",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2745843,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

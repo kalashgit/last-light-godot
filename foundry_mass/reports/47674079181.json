@@ -1,0 +1,42 @@
+{
+  "run_id": "47674079181",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 164,
+  "remaining": 196,
+  "generated": [
+    {
+      "asset_id": "ll_household_bucket",
+      "source_glb_sha256": "732d2e0be084b04a62ea019d350170f5e433b3c6a1585abd4704dc089e46c9ef",
+      "atlas_sha256": "90b8a3b8f8d276735eea764cd91a2d3e4a7a9c6a6958ceb5d1c2a0d3a5480231",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2745843,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_candle",
+      "source_glb_sha256": "c1326b2cb68e16ffd959a660bfc2d08a935ac246d999170abd420e401d0ec654",
+      "atlas_sha256": "e0386869e338156e9af3d42b07836902152255135ca85471bc81d4949fdc365b",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2705918,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

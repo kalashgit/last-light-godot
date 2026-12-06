@@ -164,9 +164,11 @@
     "ll_household_battery_pack",
     "ll_household_bed_pillow",
     "ll_household_bleach_jug",
-    "ll_household_board_game"
+    "ll_household_board_game",
+    "ll_household_bucket",
+    "ll_household_candle"
   ],
-  "last_run_id": "47623890891",
+  "last_run_id": "47674079181",
   "golden_approved": false,
-  "remaining": 198
+  "remaining": 196
 }

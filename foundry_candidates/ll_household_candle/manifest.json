@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_candle",
+  "source_glb_sha256": "c1326b2cb68e16ffd959a660bfc2d08a935ac246d999170abd420e401d0ec654",
+  "atlas_sha256": "e0386869e338156e9af3d42b07836902152255135ca85471bc81d4949fdc365b",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2705918,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
