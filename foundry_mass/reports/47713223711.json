@@ -1,0 +1,42 @@
+{
+  "run_id": "47713223711",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 166,
+  "remaining": 194,
+  "generated": [
+    {
+      "asset_id": "ll_household_card_deck",
+      "source_glb_sha256": "631bc2e720f7c978def052e33e8ba21144b741b9accda842c39cd8e6ae31b104",
+      "atlas_sha256": "a902c4af82df5d3aecdc5147e7a1961c13b3390b86e6406ad6f3c7f457194b0a",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2742578,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_ceramic_mug",
+      "source_glb_sha256": "530a468407b71a18a3a271722a70fc1f091b51b33deddebcb9b0fd7ca93f3eb8",
+      "atlas_sha256": "56c022248a31ce803745fca76b7f0fd312108a8bbc6f3e3da2e43b703163a69a",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2785683,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

@@ -166,9 +166,11 @@
     "ll_household_bleach_jug",
     "ll_household_board_game",
     "ll_household_bucket",
-    "ll_household_candle"
+    "ll_household_candle",
+    "ll_household_card_deck",
+    "ll_household_ceramic_mug"
   ],
-  "last_run_id": "47674079181",
+  "last_run_id": "47713223711",
   "golden_approved": false,
-  "remaining": 196
+  "remaining": 194
 }

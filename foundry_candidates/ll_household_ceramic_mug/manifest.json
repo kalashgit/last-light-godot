@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_ceramic_mug",
+  "source_glb_sha256": "530a468407b71a18a3a271722a70fc1f091b51b33deddebcb9b0fd7ca93f3eb8",
+  "atlas_sha256": "56c022248a31ce803745fca76b7f0fd312108a8bbc6f3e3da2e43b703163a69a",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2785683,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
