@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_bleach_jug",
+  "source_glb_sha256": "491e4831080a5c495fc4a405496cd5b0df5a73d623b1dbe0c462c9da9987de22",
+  "atlas_sha256": "ac6ebc3473c0b9aef6fc869f128b88d980036432da4b0d8477afed9ef2ec6525",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2785836,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

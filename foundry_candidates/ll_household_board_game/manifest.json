@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_board_game",
+  "source_glb_sha256": "a232fe3ef08f99db682b578ec927f40014f348ff93d5e0c76affd3f65cb1949a",
+  "atlas_sha256": "8e10600eec6531a4f4c6db23fb33c0e76de1f37d30ba07b92d6e9a7f76770b56",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2695583,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

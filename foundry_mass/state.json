@@ -162,9 +162,11 @@
     "ll_household_backpack",
     "ll_household_bar_soap",
     "ll_household_battery_pack",
-    "ll_household_bed_pillow"
+    "ll_household_bed_pillow",
+    "ll_household_bleach_jug",
+    "ll_household_board_game"
   ],
-  "last_run_id": "47586167270",
+  "last_run_id": "47623890891",
   "golden_approved": false,
-  "remaining": 200
+  "remaining": 198
 }
