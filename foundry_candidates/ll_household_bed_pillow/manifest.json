@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_bed_pillow",
+  "source_glb_sha256": "08de8bdc330f189a35a23bbd8cd0912adee7b3f0111cf7c8d88a819c60b5f07a",
+  "atlas_sha256": "24abb598a5f3c477c715eea7e1228227dbb84905484aad41142fbd995c9e6b74",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2714235,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

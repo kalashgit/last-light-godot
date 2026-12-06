@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_battery_pack",
+  "source_glb_sha256": "4f042d61a24826e4ec0df5d26aa52a30061474e3b72311e6030efd044250d4b7",
+  "atlas_sha256": "c66bcfca572bb315c44a6838c8713ccfe1b0b2e36897c53788b9fff6f1ce4763",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2627445,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

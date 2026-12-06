@@ -1,0 +1,42 @@
+{
+  "run_id": "47586167270",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 160,
+  "remaining": 200,
+  "generated": [
+    {
+      "asset_id": "ll_household_battery_pack",
+      "source_glb_sha256": "4f042d61a24826e4ec0df5d26aa52a30061474e3b72311e6030efd044250d4b7",
+      "atlas_sha256": "c66bcfca572bb315c44a6838c8713ccfe1b0b2e36897c53788b9fff6f1ce4763",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2627445,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_bed_pillow",
+      "source_glb_sha256": "08de8bdc330f189a35a23bbd8cd0912adee7b3f0111cf7c8d88a819c60b5f07a",
+      "atlas_sha256": "24abb598a5f3c477c715eea7e1228227dbb84905484aad41142fbd995c9e6b74",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2714235,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

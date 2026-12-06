@@ -160,9 +160,11 @@
     "ll_furniture_writing_desk",
     "ll_household_alarm_clock",
     "ll_household_backpack",
-    "ll_household_bar_soap"
+    "ll_household_bar_soap",
+    "ll_household_battery_pack",
+    "ll_household_bed_pillow"
   ],
-  "last_run_id": "47551406087",
+  "last_run_id": "47586167270",
   "golden_approved": false,
-  "remaining": 202
+  "remaining": 200
 }
