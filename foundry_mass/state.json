@@ -170,9 +170,11 @@
     "ll_household_card_deck",
     "ll_household_ceramic_mug",
     "ll_household_cleaning_powder",
-    "ll_household_cooking_pot"
+    "ll_household_cooking_pot",
+    "ll_household_cutting_board",
+    "ll_household_detergent_jug"
   ],
-  "last_run_id": "47748263169",
+  "last_run_id": "47865778954",
   "golden_approved": false,
-  "remaining": 192
+  "remaining": 190
 }

@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_cutting_board",
+  "source_glb_sha256": "426e76a0c569b0190733a5c782377accde6328940b0f8b191d5d96135cd588c7",
+  "atlas_sha256": "e2ba21d021784e248bfeea835c85bfe0c26428c1841480f09785b808af6ead61",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2658128,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_detergent_jug",
+  "source_glb_sha256": "71e748eb6dc3052a194be320d9571b5ab144472d5d824ca3f4c53dbfdae82401",
+  "atlas_sha256": "017d6b32ee4123e8981e0a44691c127b2518ab86f8a13903a4f99453f61eb378",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2746023,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

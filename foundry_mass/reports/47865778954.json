@@ -1,0 +1,42 @@
+{
+  "run_id": "47865778954",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 170,
+  "remaining": 190,
+  "generated": [
+    {
+      "asset_id": "ll_household_cutting_board",
+      "source_glb_sha256": "426e76a0c569b0190733a5c782377accde6328940b0f8b191d5d96135cd588c7",
+      "atlas_sha256": "e2ba21d021784e248bfeea835c85bfe0c26428c1841480f09785b808af6ead61",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2658128,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_detergent_jug",
+      "source_glb_sha256": "71e748eb6dc3052a194be320d9571b5ab144472d5d824ca3f4c53dbfdae82401",
+      "atlas_sha256": "017d6b32ee4123e8981e0a44691c127b2518ab86f8a13903a4f99453f61eb378",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2746023,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
