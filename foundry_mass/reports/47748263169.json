@@ -1,0 +1,42 @@
+{
+  "run_id": "47748263169",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 168,
+  "remaining": 192,
+  "generated": [
+    {
+      "asset_id": "ll_household_cleaning_powder",
+      "source_glb_sha256": "24e3a57ea50502f46693b923428388a8c6b6b75cc80b0a5640bf13c2afacd430",
+      "atlas_sha256": "235c964636a7581579fbfb74c4cf5aa33d9f899dfa8d6d2b24be87c10c0cf7f7",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2789707,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_cooking_pot",
+      "source_glb_sha256": "74a2ee8c08e1491de6f2334651c15bae5b28ed37d41aa61f211b1bff9954c79b",
+      "atlas_sha256": "1e870bdbd1dcf9f8d4be297aba866ebb9a60e39cd3a2702dfb802cd8e94d5d11",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2706003,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}

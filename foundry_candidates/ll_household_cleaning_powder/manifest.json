@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_cleaning_powder",
+  "source_glb_sha256": "24e3a57ea50502f46693b923428388a8c6b6b75cc80b0a5640bf13c2afacd430",
+  "atlas_sha256": "235c964636a7581579fbfb74c4cf5aa33d9f899dfa8d6d2b24be87c10c0cf7f7",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2789707,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

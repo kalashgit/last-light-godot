@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_cooking_pot",
+  "source_glb_sha256": "74a2ee8c08e1491de6f2334651c15bae5b28ed37d41aa61f211b1bff9954c79b",
+  "atlas_sha256": "1e870bdbd1dcf9f8d4be297aba866ebb9a60e39cd3a2702dfb802cd8e94d5d11",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2706003,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}
