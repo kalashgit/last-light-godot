@@ -172,9 +172,11 @@
     "ll_household_cleaning_powder",
     "ll_household_cooking_pot",
     "ll_household_cutting_board",
-    "ll_household_detergent_jug"
+    "ll_household_detergent_jug",
+    "ll_household_dinner_plate",
+    "ll_household_dish_soap"
   ],
-  "last_run_id": "47865778954",
+  "last_run_id": "47994430997",
   "golden_approved": false,
-  "remaining": 190
+  "remaining": 188
 }

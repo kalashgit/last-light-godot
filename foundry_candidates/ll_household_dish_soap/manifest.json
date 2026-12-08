@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_dish_soap",
+  "source_glb_sha256": "730e345fd9c97e96d4cbb7eef471228e10de39059f45aceb7595701af76d7750",
+  "atlas_sha256": "9543234d1e34fff42566f12d8d2ec50da6572a52717c9fa33aa5cd6fc026ca70",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2832813,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

@@ -1,0 +1,15 @@
+{
+  "asset_id": "ll_household_dinner_plate",
+  "source_glb_sha256": "4e3237771bd676ea0d1a5aaef280737b825075f7bd1bb24a8c923b08931b6567",
+  "atlas_sha256": "d71aee479af959d38e61cfc7283119ce6e217db3dc55a86d33ba3fc8b7303f01",
+  "views": 16,
+  "distinct_heading_images": 16,
+  "renderer": "Blender Cycles CPU",
+  "source_editable_blend_preserved_in_archive": true,
+  "source_blend_size_bytes": 2744298,
+  "status": "TECHNICAL_SPRITE_CANDIDATE",
+  "f11_material_approved": false,
+  "f12_world_scale_approved": false,
+  "golden_approved": false,
+  "gameplay_integrated": false
+}

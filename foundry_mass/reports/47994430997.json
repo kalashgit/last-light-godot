@@ -1,0 +1,42 @@
+{
+  "run_id": "47994430997",
+  "source_count": 360,
+  "source_plan_sha256": "e127756b16cba758441cdda848641ceddc0cc76962eeb38ac9b95e167a1d2463",
+  "batch_count": 2,
+  "completed_total": 172,
+  "remaining": 188,
+  "generated": [
+    {
+      "asset_id": "ll_household_dinner_plate",
+      "source_glb_sha256": "4e3237771bd676ea0d1a5aaef280737b825075f7bd1bb24a8c923b08931b6567",
+      "atlas_sha256": "d71aee479af959d38e61cfc7283119ce6e217db3dc55a86d33ba3fc8b7303f01",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2744298,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    },
+    {
+      "asset_id": "ll_household_dish_soap",
+      "source_glb_sha256": "730e345fd9c97e96d4cbb7eef471228e10de39059f45aceb7595701af76d7750",
+      "atlas_sha256": "9543234d1e34fff42566f12d8d2ec50da6572a52717c9fa33aa5cd6fc026ca70",
+      "views": 16,
+      "distinct_heading_images": 16,
+      "renderer": "Blender Cycles CPU",
+      "source_editable_blend_preserved_in_archive": true,
+      "source_blend_size_bytes": 2832813,
+      "status": "TECHNICAL_SPRITE_CANDIDATE",
+      "f11_material_approved": false,
+      "f12_world_scale_approved": false,
+      "golden_approved": false,
+      "gameplay_integrated": false
+    }
+  ],
+  "golden_approved": false,
+  "technical_candidate_only": true
+}
