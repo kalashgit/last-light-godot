@@ -192,9 +192,11 @@
     "ll_generated_warehouse_shelf_023",
     "ll_generated_utility_cabinet_023",
     "ll_generated_portable_generator_023",
-    "ll_generated_vending_machine_023"
+    "ll_generated_vending_machine_023",
+    "ll_generated_street_dumpster_023",
+    "ll_generated_raised_planter_023"
   ],
-  "remaining": 322,
-  "last_approved_source_bundle_tag": "foundry-created-49794387350",
+  "remaining": 320,
+  "last_approved_source_bundle_tag": "foundry-created-49911460282",
   "golden_approved": false
 }
