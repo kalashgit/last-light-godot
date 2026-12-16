@@ -188,9 +188,11 @@
     "ll_generated_street_dumpster_022",
     "ll_generated_raised_planter_022",
     "ll_generated_industrial_locker_023",
-    "ll_generated_tool_chest_023"
+    "ll_generated_tool_chest_023",
+    "ll_generated_warehouse_shelf_023",
+    "ll_generated_utility_cabinet_023"
   ],
-  "remaining": 326,
-  "last_approved_source_bundle_tag": "foundry-created-49467077262",
+  "remaining": 324,
+  "last_approved_source_bundle_tag": "foundry-created-49688956104",
   "golden_approved": false
 }
