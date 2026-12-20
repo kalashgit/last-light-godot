@@ -222,9 +222,11 @@
     "ll_generated_industrial_locker_027",
     "ll_generated_tool_chest_027",
     "ll_generated_warehouse_shelf_027",
-    "ll_generated_utility_cabinet_027"
+    "ll_generated_utility_cabinet_027",
+    "ll_generated_portable_generator_027",
+    "ll_generated_vending_machine_027"
   ],
-  "remaining": 292,
-  "last_approved_source_bundle_tag": "foundry-created-50545127439",
+  "remaining": 290,
+  "last_approved_source_bundle_tag": "foundry-created-50561365267",
   "golden_approved": false
 }
